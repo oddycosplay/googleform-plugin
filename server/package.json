@@ -1,0 +1,20 @@
+{
+  "name": "google-forms-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Source for the bundled Google Forms MCP server (server/index.mjs).",
+  "scripts": {
+    "build": "esbuild src/index.mjs --bundle --platform=node --target=node18 --format=esm --minify --legal-comments=none --outfile=index.mjs --banner:js=\"import{createRequire as __cr}from'module';const require=__cr(import.meta.url);\""
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@googleapis/forms": "^11.0.1",
+    "@googleapis/drive": "^27.1.0",
+    "google-auth-library": "^11.3.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

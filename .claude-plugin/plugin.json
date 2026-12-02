@@ -1,0 +1,10 @@
+{
+  "name": "google-forms",
+  "version": "0.1.0",
+  "description": "Konektor Google Forms: buat & edit formulir/kuis, ambil respons, ringkas dan analisis hasil, serta ekspor ke CSV — langsung dari Claude.",
+  "author": {
+    "name": "Muhammad Oddy Rizky"
+  },
+  "keywords": ["google-forms", "forms", "survey", "kuesioner", "kuis", "mcp"],
+  "license": "MIT"
+}
